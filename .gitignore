@@ -1,0 +1,8 @@
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and dependencies
+*.log
+node_modules/
