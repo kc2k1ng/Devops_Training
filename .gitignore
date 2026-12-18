@@ -2,6 +2,7 @@
 .DS_Store
 .vscode/
 .idea/
+github-recovery-codes.txt
 
 # Logs and dependencies
 *.log
